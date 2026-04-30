@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Haley
+# 👋 Hi, I'm Muhammad Ali
 
 🎓 Student | Aspiring Web Developer
 
